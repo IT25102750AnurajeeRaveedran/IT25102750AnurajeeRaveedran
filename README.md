@@ -15,7 +15,7 @@ Currently focused on **Java OOP**, **Python**, and growing towards **full-stack*
 
 ## 📌 Featured Projects
 
-### 🎓 [Student Management System](https://github.com/IT25102750AnurajeeRaveendran/Student-Management-System)
+### 🎓 [Student Management System](https://github.com/IT25102750AnurajeeRaveenran/Student-Management-System)
 > Java OOP + Python reporting scripts
 
 A console-based system to manage students, courses, and grades.
@@ -25,7 +25,7 @@ Demonstrates **inheritance**, **encapsulation**, **polymorphism**, and cross-lan
 
 ---
 
-### 🏦 [Bank Management System](https://github.com/IT25102750AnurajeeRaveendran/Bank-Management-System)
+### 🏦 [Bank Management System](https://github.com/IT25102750AnurajeeRaveedran/Bank-Management-System)
 > Java OOP — console application
 
 A Java console app simulating bank account management with full OOP design.
@@ -34,7 +34,7 @@ A Java console app simulating bank account management with full OOP design.
 
 ---
 
-### 🚗 [Vehicle Rental System](https://github.com/IT25102750AnurajeeRaveendran/VehicleRentalSystem)
+### 🚗 [Vehicle Rental System](https://github.com/IT25102750AnurajeeRaveedran/VehicleRentalSystem)
 > Java OOP console application
 
 A vehicle rental management system handling bookings, returns, and customer records.
@@ -43,7 +43,7 @@ A vehicle rental management system handling bookings, returns, and customer reco
 
 ---
 
-### 📚 [Grade Tracker](https://github.com/IT25102750AnurajeeRaveendran/Grade-Tracker)
+### 📚 [Grade Tracker](https://github.com/IT25102750AnurajeeRaveedran/Grade-Tracker)
 > Python CLI app
 
 A command line app to track subject grades, calculate GPA, and view summaries.
@@ -64,15 +64,15 @@ Includes unit tests with pytest.
 
 ## 📊 GitHub Stats
 
-![Raveendran's GitHub Stats](https://github-readme-stats.vercel.app/api?username=IT25102750AnurajeeRaveendran&show_icons=true&theme=dark&hide_border=true)
+![Raveendran's GitHub Stats](https://github-readme-stats.vercel.app/api?username=IT25102750AnurajeeRaveedran&show_icons=true&theme=dark&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=IT25102750AnurajeeRaveendran&layout=compact&theme=dark&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=IT25102750AnurajeeRaveedran&layout=compact&theme=dark&hide_border=true)
 
 ---
 
 ## 📫 Connect with me
 
-[![GitHub](https://img.shields.io/badge/GitHub-IT25102750AnurajeeRaveendran-181717?style=flat&logo=github)](https://github.com/IT25102750AnurajeeRaveendran)
+[![GitHub](https://img.shields.io/badge/GitHub-IT25102750AnurajeeRaveedran-181717?style=flat&logo=github)](https://github.com/IT25102750AnurajeeRaveedran)
 
 ---
 
