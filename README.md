@@ -1,6 +1,6 @@
-Hi, I'm Raveendran A. 👋
+Hi, I'm Raveendran A👋
 
-First-year IT undergraduate at **SLIIT**, Sri Lanka — passionate about building clean, well-structured software.
+First-year IT undergraduate at **SLIIT**, Sri Lanka, passionate about building clean, well-structured software.
 Currently focused on **Java OOP**, **Python**, and growing towards **full-stack** and **backend development**.
 
  Tech Stack
