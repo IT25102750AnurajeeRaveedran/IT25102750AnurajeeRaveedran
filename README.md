@@ -35,7 +35,7 @@ A Java console app simulating bank account management with full OOP design.
 ---
 
 ### 🚗 [Vehicle Rental System](https://github.com/IT25102750AnurajeeRaveendran/VehicleRentalSystem)
-> Java OOP — console application
+> Java OOP console application
 
 A vehicle rental management system handling bookings, returns, and customer records.
 
@@ -46,7 +46,7 @@ A vehicle rental management system handling bookings, returns, and customer reco
 ### 📚 [Grade Tracker](https://github.com/IT25102750AnurajeeRaveendran/Grade-Tracker)
 > Python CLI app
 
-A command-line app to track subject grades, calculate GPA, and view summaries.
+A command line app to track subject grades, calculate GPA, and view summaries.
 Includes unit tests with pytest.
 
 `Python` `JSON` `File I/O` `pytest`
